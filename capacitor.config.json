@@ -1,0 +1,8 @@
+{
+  "appId": "com.lopez.complauncher",
+  "appName": "Lopez's comp launcher",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix Lopez\u0027s comp launcher",
+  "description": "A Windows 11-style computer launcher with lock screen, PIN protection, dial 999 quick launch, File Manager with media player, Camera, Dialer, Games, Virtual Keyboard, and Control Panel.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
